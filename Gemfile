@@ -13,7 +13,7 @@ gem "sprockets-rails"
 gem "pg", "~> 1.1"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 5.0"
+gem "puma", "~> 7.2"
 
 # Bundle and transpile JavaScript [https://github.com/rails/jsbundling-rails]
 gem "jsbundling-rails"
@@ -75,3 +75,6 @@ gem "meta-tags"
 gem "pg_search"
 gem "rest-client", "~> 2.1"
 gem "metar-parser", require: "metar"
+
+# json 3 drops quirks_mode, still used by Rails 7.0
+gem "json", "~> 2.21"
